@@ -1,0 +1,41 @@
+{
+    "son_id": 4,
+    "kullanicilar": [
+        {
+            "id": 1,
+            "kullanici_adi": "admin",
+            "ad_soyad": "Ekipman Sorumlusu",
+            "rol": "admin",
+            "forma_no": null,
+            "parola_hash": "$2y$10$n7JGJJ81OtHqQlpRP68I7ur5MtZBW0QJqrxdyr2JqXor7rjQYKHIe",
+            "olusturma_tarihi": "2026-11-10 09:00"
+        },
+        {
+            "id": 2,
+            "kullanici_adi": "koc",
+            "ad_soyad": "Deneme Koç",
+            "rol": "koc",
+            "forma_no": null,
+            "parola_hash": "$2y$10$v4Jy80VuQ/VYcDPdtXNT4eImRZ/YU8/XhOSenfKJkcfKi50iYVch.",
+            "olusturma_tarihi": "2026-11-10 09:05"
+        },
+        {
+            "id": 3,
+            "kullanici_adi": "oyuncu55",
+            "ad_soyad": "Deneme Oyuncu A",
+            "rol": "oyuncu",
+            "forma_no": 55,
+            "parola_hash": "$2y$10$KlLA6h6DluhEwbeIQDd.meZyJ16lQK/TiED5O31.exEP6YBtNWlPC",
+            "olusturma_tarihi": "2026-11-10 09:10"
+        },
+        {
+            "id": 4,
+            "kullanici_adi": "oyuncu91",
+            "ad_soyad": "Deneme Oyuncu B",
+            "rol": "oyuncu",
+            "forma_no": 91,
+            "parola_hash": "$2y$10$KlLA6h6DluhEwbeIQDd.meZyJ16lQK/TiED5O31.exEP6YBtNWlPC",
+            "olusturma_tarihi": "2026-11-10 09:12"
+        }
+    ]
+}

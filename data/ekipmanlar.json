@@ -1,0 +1,165 @@
+{
+    "son_id": 7,
+    "ekipmanlar": [
+        {
+            "id": 1,
+            "ad": "Riddell Speedflex Kask",
+            "kategori": "Kask",
+            "beden": "L",
+            "alim_yili": 2024,
+            "notlar": "Turuncu, takım logolu.",
+            "durum": "zimmette",
+            "zimmet": {
+                "oyuncu_id": 3,
+                "oyuncu_adi": "Deneme Oyuncu A",
+                "forma_no": 55,
+                "tarih": "2026-11-20"
+            },
+            "ariza": null,
+            "gecmis": [
+                {
+                    "tarih": "2026-11-15 10:00",
+                    "tur": "ekleme",
+                    "aciklama": "Ekipman envantere eklendi."
+                },
+                {
+                    "tarih": "2026-11-20 18:30",
+                    "tur": "zimmet",
+                    "aciklama": "Deneme Oyuncu A (#55) oyuncusuna 2026-11-20 tarihinde zimmetlendi."
+                }
+            ],
+            "eklenme_tarihi": "2026-11-15 10:00",
+            "guncellenme_tarihi": "2026-11-20 18:30"
+        },
+        {
+            "id": 2,
+            "ad": "Riddell Speedflex Kask",
+            "kategori": "Kask",
+            "beden": "M",
+            "alim_yili": 2024,
+            "notlar": "Aynı adlı ikinci kask: id ile doğru kaydın değiştiğini test etmek için.",
+            "durum": "musait",
+            "zimmet": null,
+            "ariza": null,
+            "gecmis": [
+                {
+                    "tarih": "2026-11-15 10:05",
+                    "tur": "ekleme",
+                    "aciklama": "Ekipman envantere eklendi."
+                }
+            ],
+            "eklenme_tarihi": "2026-11-15 10:05",
+            "guncellenme_tarihi": "2026-11-15 10:05"
+        },
+        {
+            "id": 3,
+            "ad": "Schutt Omuzluk",
+            "kategori": "Omuzluk",
+            "beden": "XL",
+            "alim_yili": 2023,
+            "notlar": "D-Line oyuncuları için.",
+            "durum": "arizali",
+            "zimmet": null,
+            "ariza": {
+                "aciklama": "Sol askı kopuk, tokası kırık.",
+                "bildiren": "Deneme Oyuncu B",
+                "bildiren_id": 4,
+                "tarih": "2026-12-01 20:10"
+            },
+            "gecmis": [
+                {
+                    "tarih": "2026-11-16 09:00",
+                    "tur": "ekleme",
+                    "aciklama": "Ekipman envantere eklendi."
+                },
+                {
+                    "tarih": "2026-11-22 19:00",
+                    "tur": "zimmet",
+                    "aciklama": "Deneme Oyuncu B (#91) oyuncusuna 2026-11-22 tarihinde zimmetlendi."
+                },
+                {
+                    "tarih": "2026-12-01 20:10",
+                    "tur": "iade",
+                    "aciklama": "Deneme Oyuncu B oyuncusundan arıza nedeniyle geri alındı."
+                },
+                {
+                    "tarih": "2026-12-01 20:10",
+                    "tur": "ariza",
+                    "aciklama": "Arıza kaydı açıldı (Deneme Oyuncu B): Sol askı kopuk, tokası kırık."
+                }
+            ],
+            "eklenme_tarihi": "2026-11-16 09:00",
+            "guncellenme_tarihi": "2026-12-01 20:10"
+        },
+        {
+            "id": 5,
+            "ad": "Wilson GST Maç Topu",
+            "kategori": "Top",
+            "beden": "Standart",
+            "alim_yili": 2025,
+            "notlar": "Resmi maç topu. (id 4 silindiği için sıradaki id 5; silinen id tekrar kullanılmaz.)",
+            "durum": "musait",
+            "zimmet": null,
+            "ariza": null,
+            "gecmis": [
+                {
+                    "tarih": "2026-11-18 14:00",
+                    "tur": "ekleme",
+                    "aciklama": "Ekipman envantere eklendi."
+                }
+            ],
+            "eklenme_tarihi": "2026-11-18 14:00",
+            "guncellenme_tarihi": "2026-11-18 14:00"
+        },
+        {
+            "id": 6,
+            "ad": "Riddell Chin Pad",
+            "kategori": "Chin Pad",
+            "beden": "Standart",
+            "alim_yili": 2025,
+            "notlar": "",
+            "durum": "zimmette",
+            "zimmet": {
+                "oyuncu_id": 3,
+                "oyuncu_adi": "Deneme Oyuncu A",
+                "forma_no": 55,
+                "tarih": "2026-11-20"
+            },
+            "ariza": null,
+            "gecmis": [
+                {
+                    "tarih": "2026-11-18 14:10",
+                    "tur": "ekleme",
+                    "aciklama": "Ekipman envantere eklendi."
+                },
+                {
+                    "tarih": "2026-11-20 18:35",
+                    "tur": "zimmet",
+                    "aciklama": "Deneme Oyuncu A (#55) oyuncusuna 2026-11-20 tarihinde zimmetlendi."
+                }
+            ],
+            "eklenme_tarihi": "2026-11-18 14:10",
+            "guncellenme_tarihi": "2026-11-20 18:35"
+        },
+        {
+            "id": 7,
+            "ad": "Schutt Omuzluk",
+            "kategori": "Omuzluk",
+            "beden": "L",
+            "alim_yili": 2024,
+            "notlar": "",
+            "durum": "musait",
+            "zimmet": null,
+            "ariza": null,
+            "gecmis": [
+                {
+                    "tarih": "2026-11-19 11:00",
+                    "tur": "ekleme",
+                    "aciklama": "Ekipman envantere eklendi."
+                }
+            ],
+            "eklenme_tarihi": "2026-11-19 11:00",
+            "guncellenme_tarihi": "2026-11-19 11:00"
+        }
+    ]
+}
